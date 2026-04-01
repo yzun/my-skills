@@ -1,0 +1,4 @@
+interface:
+  display_name: "Feishu Doc Writer"
+  short_description: "Write Feishu docs with OpenAPI auth workflows"
+  default_prompt: "Use $feishu-doc-writer to create or update a Feishu document via OpenAPI with correct authentication setup."

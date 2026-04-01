@@ -1,0 +1,17 @@
+# Copy this file to ./feishu.config and fill in your own values.
+# Do not commit real secrets or tokens.
+
+BASE_URL=https://open.feishu.cn
+TENANT_DOMAIN=qw1yg7o07s0.feishu.cn
+APP_ID=cli_xxx
+APP_SECRET=xxx
+
+# Runtime values for write operations:
+# ACCESS_TOKEN=t-xxx
+# APP_ACCESS_TOKEN=a-xxx
+# REFRESH_TOKEN=r-xxx
+# OAUTH_CODE=code-from-callback
+# DOCUMENT_ID=doxcxxx
+# TITLE=Weekly Project Update
+# TEXT=First paragraph line
+# FOLDER_TOKEN=fldcnxxx
